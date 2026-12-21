@@ -79,16 +79,15 @@ This project uses a synthetic practice dataset containing 10,000 Indian domestic
 
 ## 👨‍💻 Authors
 
-**B. Bhanu Yaswanth Reddy**
-**B. Bharat Kumar**
-**P. Ganesh**
+- **B. Bhanu Yaswanth Reddy**
+- **B. Bharat Kumar**
+- **P. Ganesh**
 
-Data Analytics Trainee | Aspiring Data Analyst
-
+**Data Analytics Trainees**  
 Codegnan, Hyderabad, Telangana, India
 
 ---
 
 ⭐ Feel free to explore the project and share your feedback!
 
-#PowerBI #DataAnalytics #DataVisualization #DAX #FlightAnalytics
+**#PowerBI #DataAnalytics #DataVisualization #DAX #FlightAnalytics**
