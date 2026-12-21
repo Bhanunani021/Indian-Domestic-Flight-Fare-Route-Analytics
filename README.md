@@ -77,9 +77,11 @@ Indian-Domestic-Flight-Fare-Route-Analytics/
 
 This project uses a synthetic practice dataset containing 10,000 Indian domestic flight records covering 2024–2025. It is intended for learning and demonstration purposes and does not represent verified real-world airline data.
 
-## 👨‍💻 Author
+## 👨‍💻 Authors
 
-**Bhanu Yaswanth Reddy Bhemavarapu**
+**B. Bhanu Yaswanth Reddy**
+**B. Bharat Kumar**
+**P. Ganesh**
 
 Data Analytics Trainee | Aspiring Data Analyst
 
