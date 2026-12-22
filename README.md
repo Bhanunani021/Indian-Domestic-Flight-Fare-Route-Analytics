@@ -51,10 +51,6 @@ Indian-Domestic-Flight-Fare-Route-Analytics/
 └── README.md
 ```
 
-## 📽️ Project Review Presentation
-
-[View Project Review Presentation](Flight_Analytics_Project_Review.pptx)
-
 ## 🎨 Dashboard Theme
 
 | Color | Hex Code |
